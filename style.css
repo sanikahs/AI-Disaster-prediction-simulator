@@ -1,0 +1,69 @@
+/* General Reset */
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Segoe UI', sans-serif; }
+body { background: linear-gradient(135deg,#0f2027,#203a43,#2c5364); color:#fff; overflow-x:hidden; }
+
+/* Moving Clouds */
+.clouds { position:fixed; top:0; left:0; width:100%; height:100%; overflow:hidden; z-index:-1; }
+.cloud { position:absolute; background:rgba(255,255,255,0.1); border-radius:50%; }
+.cloud1 { width:200px; height:80px; top:10%; left:-200px; animation:moveCloud 60s linear infinite; }
+.cloud2 { width:150px; height:60px; top:30%; left:-150px; animation:moveCloud 90s linear infinite; }
+.cloud3 { width:180px; height:70px; top:60%; left:-180px; animation:moveCloud 120s linear infinite; }
+@keyframes moveCloud { 0%{left:-200px;} 100%{left:120%;} }
+
+/* Header */
+header { text-align:center; padding:50px 20px; animation:fadeInDown 1s ease-in-out; }
+header h1 { font-size:3rem; margin-bottom:10px; background: linear-gradient(90deg,#ff4e50,#f9d423); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+header p { font-size:1.2rem; animation:fadeIn 2s ease-in-out; }
+
+/* Sections */
+section { padding:50px 20px; max-width:1200px; margin:auto; text-align:center; }
+h2 { font-size:2rem; margin-bottom:30px; position:relative; }
+h2::after { content:""; width:80px; height:4px; background:#ff4e50; display:block; margin:10px auto 0; border-radius:2px; }
+
+/* Simulator Section */
+.simulator-section button { background:#ff4e50; border:none; padding:15px 30px; border-radius:50px; cursor:pointer; font-size:1.2rem; transition:transform 0.3s, box-shadow 0.3s; }
+.simulator-section button:hover { transform:scale(1.1); box-shadow:0 0 20px #ff4e50; }
+.risk-container { margin-top:20px; }
+.risk-bar { width:100%; height:30px; background:rgba(255,255,255,0.2); border-radius:50px; overflow:hidden; margin-bottom:10px; }
+#riskFill { height:100%; width:0; background:linear-gradient(90deg,#ff4e50,#f9d423); display:flex; align-items:center; justify-content:center; font-weight:bold; border-radius:50px; transition: width 1s ease-in-out; animation:pulse 1.5s infinite; }
+
+/* Radar Chart */
+.radar-chart { position:relative; width:300px; height:300px; margin:auto; }
+.circle { position:absolute; border:1px dashed rgba(255,255,255,0.3); border-radius:50%; top:50%; left:50%; transform:translate(-50%,-50%); }
+.circle1 { width:300px; height:300px; }
+.circle2 { width:220px; height:220px; }
+.circle3 { width:140px; height:140px; }
+.axes { position:absolute; top:50%; left:50%; width:100%; height:100%; transform:translate(-50%,-50%); }
+.axis { position:absolute; text-align:center; font-size:0.8rem; color:#fff; }
+.axis1 { transform:translate(-50%, -150px); }
+.axis2 { transform:rotate(72deg) translate(-50%,-150px); }
+.axis3 { transform:rotate(144deg) translate(-50%,-150px); }
+.axis4 { transform:rotate(216deg) translate(-50%,-150px); }
+.axis5 { transform:rotate(288deg) translate(-50%,-150px); }
+.risk-area { position:absolute; top:50%; left:50%; width:0; height:0; background:rgba(255,78,80,0.4); clip-path:polygon(0% 0%); transform:translate(-50%,-50%); transition:clip-path 1s ease-in-out; }
+
+/* Historical Data */
+.stats-cards { display:flex; justify-content:space-around; flex-wrap:wrap; }
+.card { background: rgba(255,255,255,0.05); padding:20px; margin:10px; border-radius:15px; flex:1 1 250px; transition: transform 0.3s; }
+.card:hover { transform:scale(1.05); }
+.bar { width:100%; height:20px; background:rgba(255,255,255,0.2); border-radius:10px; margin:10px 0; }
+.fill { height:100%; background:linear-gradient(90deg,#ff4e50,#f9d423); border-radius:10px; }
+
+/* Tips Section */
+.tips-cards { display:flex; flex-wrap:wrap; justify-content:center; gap:20px; }
+.tip-card { background: rgba(255,255,255,0.05); padding:20px; border-radius:15px; width:250px; transition: transform 0.3s, box-shadow 0.3s; position:relative; overflow:hidden; }
+.tip-card:hover { transform:translateY(-10px); box-shadow:0 10px 20px rgba(0,0,0,0.5); }
+.tip-card h3 { margin:10px 0; font-size:1.2rem; color:#ff4e50; }
+.tip-card p { font-size:0.9rem; color:#fff; line-height:1.4; }
+.tip-step { position:absolute; top:-15px; left:-15px; background:#ff4e50; width:40px; height:40px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:bold; font-size:1.2rem; box-shadow:0 4px 10px rgba(0,0,0,0.3); }
+
+/* Alert Box */
+#alertBox { position:fixed; top:20px; right:20px; background:#ff4e50; padding:15px 25px; border-radius:10px; box-shadow:0 0 20px #ff4e50; opacity:0; transition:opacity 0.5s; }
+
+/* Footer */
+footer { text-align:center; padding:20px; background:rgba(0,0,0,0.3); margin-top:50px; }
+
+/* Animations */
+@keyframes fadeInDown {0%{opacity:0;transform:translateY(-50px);}100%{opacity:1;transform:translateY(0);}}
+@keyframes fadeIn {0%{opacity:0;}100%{opacity:1;}}
+@keyframes pulse {0%{box-shadow:0 0 0 rgba(255,78,80,0.7);}50%{box-shadow:0 0 20px rgba(255,78,80,0.7);}100%{box-shadow:0 0 0 rgba(255,78,80,0.7);}}

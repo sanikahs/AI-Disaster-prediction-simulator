@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Disaster Monitoring Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Moving Clouds Background -->
+<div class="clouds">
+  <div class="cloud cloud1"></div>
+  <div class="cloud cloud2"></div>
+  <div class="cloud cloud3"></div>
+</div>
+
+<!-- Header -->
+<header>
+  <h1>🌪 AI Disaster Monitoring Dashboard</h1>
+  <p>Real-time AI prediction of disaster risks</p>
+</header>
+
+<!-- Prediction Simulator -->
+<section class="simulator-section">
+  <h2>Disaster Risk Simulator</h2>
+  <button id="predictBtn">Predict Disaster Risk</button>
+  <div id="aiStatus">AI Status: <span>Idle</span></div>
+
+  <div class="risk-container">
+    <div class="risk-bar">
+      <div id="riskFill">0%</div>
+    </div>
+    <div id="riskMessage">No prediction yet.</div>
+  </div>
+</section>
+
+<!-- Radar Chart -->
+<section class="radar-section">
+  <h2>Disaster Risk Radar</h2>
+  <div class="radar-chart">
+    <div class="circle circle1"></div>
+    <div class="circle circle2"></div>
+    <div class="circle circle3"></div>
+    <div class="axes">
+      <div class="axis axis1">Earthquake</div>
+      <div class="axis axis2">Flood</div>
+      <div class="axis axis3">Storm</div>
+      <div class="axis axis4">Wildfire</div>
+      <div class="axis axis5">Tsunami</div>
+    </div>
+    <div class="risk-area" id="riskArea"></div>
+  </div>
+</section>
+
+<!-- Historical Data Section -->
+<section class="history-section">
+  <h2>Historical Disaster Data</h2>
+  <div class="stats-cards">
+    <div class="card">
+      <h3>Earthquake</h3>
+      <div class="bar"><div class="fill" style="width: 70%"></div></div>
+      <span>70% occurrence</span>
+    </div>
+    <div class="card">
+      <h3>Flood</h3>
+      <div class="bar"><div class="fill" style="width: 50%"></div></div>
+      <span>50% occurrence</span>
+    </div>
+    <div class="card">
+      <h3>Storm</h3>
+      <div class="bar"><div class="fill" style="width: 85%"></div></div>
+      <span>85% occurrence</span>
+    </div>
+  </div>
+</section>
+
+<!-- Safety Tips Section -->
+<section class="tips-section">
+  <h2>Safety Tips & Steps</h2>
+  <div class="tips-cards">
+    <div class="tip-card">
+      <div class="tip-step">1</div>
+      <h3>Prepare Emergency Kit</h3>
+      <p>Include food, water, first-aid, flashlight, and important documents.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-step">2</div>
+      <h3>Stay Informed</h3>
+      <p>Monitor alerts from local authorities and weather apps regularly.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-step">3</div>
+      <h3>Have Evacuation Plan</h3>
+      <p>Know the nearest shelters and safe routes in advance.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-step">4</div>
+      <h3>Secure Your Home</h3>
+      <p>Reinforce windows, doors, and remove loose objects outside.</p>
+    </div>
+    <div class="tip-card">
+      <div class="tip-step">5</div>
+      <h3>Practice Drills</h3>
+      <p>Run regular family drills for earthquakes, floods, or storms.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Alerts -->
+<div id="alertBox"></div>
+
+<!-- Footer -->
+<footer>
+  <p>© 2025 AI Disaster Dashboard | Made with ❤</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
